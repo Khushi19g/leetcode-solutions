@@ -9,6 +9,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Khushi19g/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/Khushi19g/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Khushi19g/leetcode-solutions/tree/master/0136-single-number) |
+| [0283-move-zeroes](https://github.com/Khushi19g/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/Khushi19g/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Khushi19g/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Bit Manipulation
@@ -41,6 +42,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Khushi19g/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0283-move-zeroes](https://github.com/Khushi19g/leetcode-solutions/tree/master/0283-move-zeroes) |
 ## Sorting
 |  |
 | ------- |
